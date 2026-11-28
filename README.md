@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
-  <a href="https://github.com/anypay/prices-rs"><img src="https://img.shields.io/badge/prices--rs-0.0.17-00AB55?style=for-the-badge&labelColor=161C24" alt="Prices CLI" /></a>
-  <a href="https://brew.sh"><img src="https://img.shields.io/badge/Homebrew-macOS-FBB040?style=for-the-badge&labelColor=161C24" alt="Homebrew" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
+  <a href="https://github.com/anypay/prices-rs"><img src="https://img.shields.io/badge/prices--rs-0.0.17-0077C0?style=for-the-badge&labelColor=161616" alt="Prices CLI" /></a>
+  <a href="https://brew.sh"><img src="https://img.shields.io/badge/Homebrew-macOS-FBB040?style=for-the-badge&labelColor=161616" alt="Homebrew" /></a>
 </p>
 
 <p align="center">
@@ -160,6 +160,6 @@ The **Prices binary** that this formula installs is governed by the license in [
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
